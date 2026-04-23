@@ -55,6 +55,7 @@ docs/.docusaurus/
 docs/build/
 docs/.vitepress/dist/
 docs/.next/
+docs
 
 # OS / editor
 .DS_Store
