@@ -1,0 +1,64 @@
+# Node / JS
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build outputs
+dist/
+build/
+.turbo/
+.vite/
+
+# Tauri / Rust
+apps/desktop/src-tauri/target/
+*.dSYM/
+
+# Local env / secrets
+.env
+.env.*
+!.env.example
+
+# Local app data
+.local/
+
+# SQLite
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*-wal
+*-shm
+
+# Uploads / recordings
+uploads/
+*.webm
+*.wav
+*.m4a
+*.mp3
+*.ogg
+
+# whisper.cpp (vendored)
+whisper.cpp/build/
+whisper.cpp/bin/
+whisper.cpp/models/*.bin
+whisper.cpp/models/*.ggml
+whisper.cpp/models/*.mlmodelc
+whisper.cpp/*.log
+
+# Docs build outputs (if you add a docs site later)
+docs/.docusaurus/
+docs/build/
+docs/.vitepress/dist/
+docs/.next/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

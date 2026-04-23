@@ -1,0 +1,20 @@
+{
+  "productName": "AI Meeting Notepad",
+  "version": "0.0.1",
+  "identifier": "com.local.ainote",
+  "build": {
+    "frontendDist": "../dist",
+    "devUrl": "http://localhost:1420"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "AI Meeting Notepad",
+        "width": 1280,
+        "height": 800,
+        "resizable": true
+      }
+    ]
+  }
+}
+
